@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Strój</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4ff;
+      text-align: center;
+      padding: 30px;
+    }
+
+    h1 {
+      color: #1a2744;
+      font-size: 2em;
+    }
+
+    p.opis {
+      font-size: 1.1em;
+      color: #444;
+      max-width: 600px;
+      margin: 10px auto 40px;
+    }
+
+    .galeria {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .postac {
+      background: white;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      padding: 20px;
+      width: 540px;
+    }
+
+    .postac img {
+      width: 500px;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .postac h2 {
+      margin-top: 15px;
+      color: #1a2744;
+    }
+
+    .postac p {
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Strój szkolny</h1>
+  <p class="opis">
+    Witaj na mojej stronie o stroju! Odpowiedni ubiór w szkole pokazuje szacunek
+    do innych i pomaga skupić się na nauce. Poniżej znajdziesz przykładowe wizerunki
+    ucznia i nauczyciela.
+  </p>
+
+  <div class="galeria">
+
+    <div class="postac">
+      <img src="ja.png" alt="Uczeń">
+      <h2>Uczeń</h2>
+      <p>Granatowy garnitur, biała koszula i czerwony krawat</p>
+    </div>
+
+    <div class="postac">
+      <img src="nauczyciel.png" alt="Nauczyciel">
+      <h2>Nauczyciel</h2>
+      <p>Granatowy garnitur, skrzyżowane ręce i pewny siebie wygląd</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
